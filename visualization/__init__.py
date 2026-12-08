@@ -1,0 +1,1 @@
+"""Automaton diagram rendering helpers."""
